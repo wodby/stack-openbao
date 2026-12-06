@@ -1,0 +1,14 @@
+name: openbao
+title: OpenBao
+icon: openbao
+category: devtools
+
+services:
+- name: openbao
+  title: OpenBao
+  service: openbao
+  required: true
+  main: true
+  volumes:
+  - name: data
+    size: 5
