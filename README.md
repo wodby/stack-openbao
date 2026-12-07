@@ -11,6 +11,7 @@ composition for OpenBao.
 
 - [OpenBao stack on Wodby](https://wodby.com/stacks/openbao)
 - [Browse Wodby application stacks](https://wodby.com/stacks)
+- [OpenBao stack guide](https://wodby.com/docs/2.0/stacks/catalog/openbao/)
 - [Wodby stack documentation](https://wodby.com/docs/2.0/stacks/)
 - [Stack manifest reference](https://wodby.com/docs/2.0/stacks/template/)
 
@@ -41,7 +42,7 @@ wodby stack validate-manifest stack.yml --org <org-id>
 Set the **Admin password** when you create the app. OpenBao initializes and unseals itself on the first deployment;
 sign in to the web UI at the `openbao` service's HTTPS domain with the **Username** method, user `admin`. A KV version 2
 secrets engine is ready at `secret/`. See the
-[service README](https://github.com/wodby/service-openbao#sign-in).
+[OpenBao stack guide](https://wodby.com/docs/2.0/stacks/catalog/openbao/).
 
 OpenBao unseals itself with a key Wodby generates for the service, so it starts without manual unsealing. Wodby doesn't
 back up OpenBao: save Raft snapshots with `bao operator raft snapshot save`.
