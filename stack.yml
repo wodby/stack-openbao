@@ -1,7 +1,8 @@
 name: openbao
 title: OpenBao
 icon: openbao
-category: devtools
+category: networking
+docs: https://wodby.com/docs/2.0/stacks/catalog/openbao/
 
 services:
 - name: openbao
